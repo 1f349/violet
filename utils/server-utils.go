@@ -1,8 +1,8 @@
 package utils
 
 import (
+	"charm.land/log/v2"
 	"errors"
-	"github.com/charmbracelet/log"
 	"net"
 	"net/http"
 	"strings"

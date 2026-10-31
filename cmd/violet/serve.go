@@ -1,6 +1,7 @@
 package main
 
 import (
+	"charm.land/log/v2"
 	"context"
 	"encoding/json"
 	"flag"
@@ -18,7 +19,6 @@ import (
 	"github.com/1f349/violet/servers/api"
 	"github.com/1f349/violet/servers/conf"
 	"github.com/1f349/violet/utils"
-	"github.com/charmbracelet/log"
 	"github.com/cloudflare/tableflip"
 	"github.com/google/subcommands"
 	"io/fs"
