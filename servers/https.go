@@ -36,9 +36,9 @@ func NewHttpsServer(conf *conf.Conf) *http.Server {
 			MinVersion: tls.VersionTLS12,
 			CurvePreferences: []tls.CurveID{
 				tls.X25519MLKEM768, // Go 1.24+
+				tls.CurveP384,
 				tls.X25519,         // Go 1.8+
 				tls.CurveP256,
-				tls.CurveP384,
 			},
 			CipherSuites: []uint16{
 				tls.TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256,
